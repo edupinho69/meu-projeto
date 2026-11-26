@@ -1,0 +1,1767 @@
+[0m13:10:48.039232 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002500B9523C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000250082D1950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002500DF03C50>]}
+
+
+============================== 13:10:48.048728 | 4fd14df7-5bc7-47d1-9ece-a9090b8781d6 ==============================
+[0m13:10:48.048728 [info ] [MainThread]: Running with dbt=1.12.7
+[0m13:10:48.049369 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\erpin\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14\\logs'}
+[0m13:10:48.051348 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  Could not find profile named 'ecox14'
+[0m13:10:48.052226 [debug] [MainThread]: Command `dbt run` failed at 13:10:48.052114 after 0.14 seconds
+[0m13:10:48.052486 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002500DEEF5C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002500DF7CA70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002500DF49BF0>]}
+[0m13:10:48.052734 [debug] [MainThread]: Flushing usage events
+[0m13:10:48.864688 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:17:28.746052 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277153323C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027711C31950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277177A3C50>]}
+
+
+============================== 13:17:28.749309 | 297429ce-c9b6-43bf-87ab-4f76be74dbf4 ==============================
+[0m13:17:28.749309 [info ] [MainThread]: Running with dbt=1.12.7
+[0m13:17:28.749830 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\erpin\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14\\logs'}
+[0m13:17:28.804547 [info ] [MainThread]: dbt version: 1.12.7
+[0m13:17:28.805079 [info ] [MainThread]: python version: 3.13.14
+[0m13:17:28.805432 [info ] [MainThread]: python path: C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Scripts\python.exe
+[0m13:17:28.805711 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:17:28.806029 [info ] [MainThread]: Using profiles dir at C:\Users\erpin\.dbt
+[0m13:17:28.806283 [info ] [MainThread]: Using profiles.yml file at C:\Users\erpin\.dbt\profiles.yml
+[0m13:17:28.806603 [info ] [MainThread]: Using dbt_project.yml file at C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\dbt_project.yml
+[0m13:17:28.885466 [info ] [MainThread]: Configuration:
+[0m13:17:28.886000 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m13:17:28.886387 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:17:28.886621 [info ] [MainThread]: Required dependencies:
+[0m13:17:28.886863 [debug] [MainThread]: Executing "git --help"
+[0m13:17:28.929334 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:17:28.929808 [debug] [MainThread]: STDERR: "b''"
+[0m13:17:28.930105 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:17:28.930463 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:17:28.930822 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:17:28.931178 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\erpin\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m13:17:28.931923 [debug] [MainThread]: Command `dbt debug` failed at 13:17:28.931834 after 0.28 seconds
+[0m13:17:28.932168 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277177B3CE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277179239B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277178E2690>]}
+[0m13:17:28.932423 [debug] [MainThread]: Flushing usage events
+[0m13:17:29.708381 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:20:18.838468 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257C70323C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257C39C1950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257C94A3C50>]}
+
+
+============================== 13:20:18.844015 | d6d7c421-816e-41a2-a3e4-5455789858e1 ==============================
+[0m13:20:18.844015 [info ] [MainThread]: Running with dbt=1.12.7
+[0m13:20:18.844595 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14\\logs'}
+[0m13:20:18.863751 [info ] [MainThread]: dbt version: 1.12.7
+[0m13:20:18.864195 [info ] [MainThread]: python version: 3.13.14
+[0m13:20:18.864510 [info ] [MainThread]: python path: C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Scripts\python.exe
+[0m13:20:18.864838 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m13:20:19.074835 [info ] [MainThread]: Using profiles dir at C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14
+[0m13:20:19.075377 [info ] [MainThread]: Using profiles.yml file at C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\profiles.yml
+[0m13:20:19.075796 [info ] [MainThread]: Using dbt_project.yml file at C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\dbt_project.yml
+[0m13:20:19.087557 [info ] [MainThread]: adapter type: duckdb
+[0m13:20:19.088158 [info ] [MainThread]: adapter version: 1.11.1
+[0m13:20:19.210652 [info ] [MainThread]: Configuration:
+[0m13:20:19.211205 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:20:19.211597 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:20:19.211841 [info ] [MainThread]: Required dependencies:
+[0m13:20:19.212066 [debug] [MainThread]: Executing "git --help"
+[0m13:20:19.252237 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:20:19.252638 [debug] [MainThread]: STDERR: "b''"
+[0m13:20:19.252921 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:20:19.253291 [info ] [MainThread]: Connection:
+[0m13:20:19.253630 [info ] [MainThread]:   database: projeto
+[0m13:20:19.253930 [info ] [MainThread]:   schema: ouro
+[0m13:20:19.254269 [info ] [MainThread]:   path: C:/Unifei/Matérias/ECOX14/meu-projeto/meu-projeto/dados/ouro/projeto.duckdb
+[0m13:20:19.254566 [info ] [MainThread]:   config_options: None
+[0m13:20:19.254852 [info ] [MainThread]:   extensions: None
+[0m13:20:19.255145 [info ] [MainThread]:   settings: {}
+[0m13:20:19.255434 [info ] [MainThread]:   external_root: .
+[0m13:20:19.255688 [info ] [MainThread]:   use_credential_provider: None
+[0m13:20:19.255925 [info ] [MainThread]:   attach: None
+[0m13:20:19.256141 [info ] [MainThread]:   filesystems: None
+[0m13:20:19.256356 [info ] [MainThread]:   remote: None
+[0m13:20:19.256557 [info ] [MainThread]:   plugins: None
+[0m13:20:19.256760 [info ] [MainThread]:   disable_transactions: False
+[0m13:20:19.257216 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m13:20:19.586290 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m13:20:21.816342 [debug] [MainThread]: Using duckdb connection "debug"
+[0m13:20:21.816650 [debug] [MainThread]: On debug: select 1 as id
+[0m13:20:21.816851 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:20:21.878310 [debug] [MainThread]: DuckDB adapter: duckdb error: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m13:20:21.878725 [debug] [MainThread]: DuckDB adapter: Error running SQL: select 1 as id
+[0m13:20:21.878935 [debug] [MainThread]: DuckDB adapter: Rolling back transaction.
+[0m13:20:21.879102 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:20:21.892813 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m13:20:21.893356 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:20:21.893681 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m13:20:21.894702 [debug] [MainThread]: Command `dbt debug` failed at 13:20:21.894601 after 3.18 seconds
+[0m13:20:21.894933 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:20:21.895158 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257C97D23F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257C98BB770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257C9872030>]}
+[0m13:20:21.895449 [debug] [MainThread]: Flushing usage events
+[0m13:20:22.686934 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:20:48.849756 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F26323C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203EEF71950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F4B03C50>]}
+
+
+============================== 13:20:48.853492 | 68efb274-91ef-4a20-98e5-cea1fbe236d0 ==============================
+[0m13:20:48.853492 [info ] [MainThread]: Running with dbt=1.12.7
+[0m13:20:48.854066 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14\\logs'}
+[0m13:20:49.154597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '68efb274-91ef-4a20-98e5-cea1fbe236d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F294B820>]}
+[0m13:20:49.205259 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '68efb274-91ef-4a20-98e5-cea1fbe236d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F4A9A9C0>]}
+[0m13:20:49.207553 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m13:20:49.457303 [debug] [MainThread]: checksum: fb141e8de347aaa9c37d18bdf2b2dd61931c3d935e5d8666cca006973b227fef, vars: {}, profile: ecox14, target: dev, version: 1.12.7
+[0m13:20:49.458235 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m13:20:49.458709 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '68efb274-91ef-4a20-98e5-cea1fbe236d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F4C72B50>]}
+[0m13:20:52.421269 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `relationships` defined on
+'fato_pratica_musical' in package 'ecox14' (models\schema.yml). Arguments to
+generic tests should be nested under the `arguments` property.
+[0m13:20:52.422023 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '68efb274-91ef-4a20-98e5-cea1fbe236d0', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F62BEB70>]}
+[0m13:20:52.719097 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '68efb274-91ef-4a20-98e5-cea1fbe236d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F63B5710>]}
+[0m13:20:52.864432 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\manifest.json
+[0m13:20:52.881000 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\semantic_manifest.json
+[0m13:20:53.094764 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\osi_document.json
+[0m13:20:53.146512 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '68efb274-91ef-4a20-98e5-cea1fbe236d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F62E7E10>]}
+[0m13:20:53.146941 [info ] [MainThread]: Found 4 models, 8 data tests, 2 sources, 512 macros
+[0m13:20:53.147410 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '68efb274-91ef-4a20-98e5-cea1fbe236d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F6846150>]}
+[0m13:20:53.149277 [info ] [MainThread]: 
+[0m13:20:53.149809 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m13:20:53.150145 [info ] [MainThread]: 
+[0m13:20:53.150564 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:20:53.156203 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_projeto'
+[0m13:20:53.311643 [debug] [ThreadPool]: Using duckdb connection "list_projeto"
+[0m13:20:53.312619 [debug] [ThreadPool]: On list_projeto: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "list_projeto"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"projeto"'
+    
+  
+  
+[0m13:20:53.313379 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:20:53.347636 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m13:20:53.348715 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "list_projeto"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"projeto"'
+    
+  
+  
+[0m13:20:53.349084 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:20:53.349435 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:20:53.375757 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m13:20:53.376269 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: macro list_schemas
+[0m13:20:53.376589 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:20:53.376916 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:20:53.404359 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:20:53.404834 [debug] [MainThread]: Connection 'list_projeto' was properly closed.
+[0m13:20:53.405154 [info ] [MainThread]: 
+[0m13:20:53.406082 [info ] [MainThread]: Finished running  in 0 hours 0 minutes and 0.25 seconds (0.25s).
+[0m13:20:53.406860 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m13:20:53.577680 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 110, in exception_handler
+    yield
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 147, in add_query
+    cursor = connection.handle.cursor()
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 96, in handle
+    self._handle.resolve(self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 120, in resolve
+    return self.opener(connection)
+           ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 68, in open
+    connection.handle = cls._ENV.handle()
+                        ~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\local.py", line 79, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\__init__.py", line 164, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+_duckdb.IOException: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 110, in exception_handler
+    yield
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\impl.py", line 1372, in execute_macro
+    result = macro_function(**kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 427, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 20, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\clients\jinja.py", line 151, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 50, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\clients\jinja.py", line 151, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 33, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\clients\jinja.py", line 151, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 52, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\record.py", line 538, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\impl.py", line 523, in execute
+    return self.connections.execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 145, in execute
+    return super().execute(sql, auto_begin, fetch, limit)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 219, in execute
+    _, cursor = self.add_query(sql, auto_begin)
+                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 131, in add_query
+    with self.exception_handler(sql):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 117, in exception_handler
+    self.rollback_if_open()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\connections.py", line 125, in rollback_if_open
+    if conn is not None and conn.handle and conn.transaction_open:
+                            ^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 96, in handle
+    self._handle.resolve(self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 120, in resolve
+    return self.opener(connection)
+           ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 68, in open
+    connection.handle = cls._ENV.handle()
+                        ~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\local.py", line 79, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\__init__.py", line 164, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+_duckdb.IOException: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 404, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\main.py", line 609, in run
+    results = task.run()
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 775, in run
+    result = self.execute_with_hooks(selected_uids)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 701, in execute_with_hooks
+    before_run_status = self.before_run(adapter, selected_uids)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\run.py", line 1313, in before_run
+    self.create_schemas(adapter, required_schemas)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 883, in create_schemas
+    existing_schemas_lowered.update(ls_future.result())
+                                    ~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 453, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 402, in __get_result
+    raise self._exception
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\utils\executor.py", line 20, in connected
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 858, in list_schemas
+    for s in adapter.list_schemas(database_quoted)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\impl.py", line 221, in list_schemas
+    results = self.execute_macro(LIST_SCHEMAS_MACRO_NAME, kwargs={"database": database})
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\impl.py", line 1371, in execute_macro
+    with self.connections.exception_handler(f"macro {macro_name}"):
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 117, in exception_handler
+    self.rollback_if_open()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\connections.py", line 125, in rollback_if_open
+    if conn is not None and conn.handle and conn.transaction_open:
+                            ^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 96, in handle
+    self._handle.resolve(self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 120, in resolve
+    return self.opener(connection)
+           ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 68, in open
+    connection.handle = cls._ENV.handle()
+                        ~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\local.py", line 79, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\__init__.py", line 164, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+_duckdb.IOException: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+[0m13:20:53.578890 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m13:20:53.579698 [debug] [MainThread]: Command `dbt run` failed at 13:20:53.579592 after 4.84 seconds
+[0m13:20:53.580044 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F68545D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F6CF4230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203F6CF4190>]}
+[0m13:20:53.580296 [debug] [MainThread]: Flushing usage events
+[0m13:20:54.427198 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:21:23.753793 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FECA5323C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FEC6E01950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FECCA03C50>]}
+
+
+============================== 13:21:23.757677 | c8e08ee5-9320-4961-9744-848756f1aeb0 ==============================
+[0m13:21:23.757677 [info ] [MainThread]: Running with dbt=1.12.7
+[0m13:21:23.758220 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14', 'invocation_command': 'dbt run', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14\\logs'}
+[0m13:21:24.012600 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c8e08ee5-9320-4961-9744-848756f1aeb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FECA84B820>]}
+[0m13:21:24.059376 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c8e08ee5-9320-4961-9744-848756f1aeb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FECC99A9C0>]}
+[0m13:21:24.061624 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m13:21:24.257104 [debug] [MainThread]: checksum: fb141e8de347aaa9c37d18bdf2b2dd61931c3d935e5d8666cca006973b227fef, vars: {}, profile: ecox14, target: dev, version: 1.12.7
+[0m13:21:24.376714 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m13:21:24.377036 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m13:21:24.377220 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m13:21:24.384094 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c8e08ee5-9320-4961-9744-848756f1aeb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FECE0EB450>]}
+[0m13:21:24.489537 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\manifest.json
+[0m13:21:24.491856 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\semantic_manifest.json
+[0m13:21:24.509816 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\osi_document.json
+[0m13:21:24.519128 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c8e08ee5-9320-4961-9744-848756f1aeb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FECE161400>]}
+[0m13:21:24.519491 [info ] [MainThread]: Found 4 models, 8 data tests, 2 sources, 512 macros
+[0m13:21:24.519983 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c8e08ee5-9320-4961-9744-848756f1aeb0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FECE366430>]}
+[0m13:21:24.521320 [info ] [MainThread]: 
+[0m13:21:24.521740 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m13:21:24.521990 [info ] [MainThread]: 
+[0m13:21:24.522406 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:21:24.525896 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_projeto'
+[0m13:21:24.581359 [debug] [ThreadPool]: Using duckdb connection "list_projeto"
+[0m13:21:24.581667 [debug] [ThreadPool]: On list_projeto: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "list_projeto"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"projeto"'
+    
+  
+  
+[0m13:21:24.581861 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:21:24.599505 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m13:21:24.599915 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "list_projeto"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"projeto"'
+    
+  
+  
+[0m13:21:24.600140 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:21:24.600339 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:21:24.613356 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m13:21:24.613707 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: macro list_schemas
+[0m13:21:24.613913 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:21:24.614089 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:21:24.626988 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:21:24.627305 [debug] [MainThread]: Connection 'list_projeto' was properly closed.
+[0m13:21:24.627523 [info ] [MainThread]: 
+[0m13:21:24.627985 [info ] [MainThread]: Finished running  in 0 hours 0 minutes and 0.11 seconds (0.11s).
+[0m13:21:24.628479 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m13:21:24.637278 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 110, in exception_handler
+    yield
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 147, in add_query
+    cursor = connection.handle.cursor()
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 96, in handle
+    self._handle.resolve(self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 120, in resolve
+    return self.opener(connection)
+           ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 68, in open
+    connection.handle = cls._ENV.handle()
+                        ~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\local.py", line 79, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\__init__.py", line 164, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+_duckdb.IOException: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 110, in exception_handler
+    yield
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\impl.py", line 1372, in execute_macro
+    result = macro_function(**kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 427, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 20, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\clients\jinja.py", line 151, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 50, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\clients\jinja.py", line 151, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 33, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\clients\jinja.py", line 151, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 52, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\record.py", line 538, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\impl.py", line 523, in execute
+    return self.connections.execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 145, in execute
+    return super().execute(sql, auto_begin, fetch, limit)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 219, in execute
+    _, cursor = self.add_query(sql, auto_begin)
+                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 131, in add_query
+    with self.exception_handler(sql):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 117, in exception_handler
+    self.rollback_if_open()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\connections.py", line 125, in rollback_if_open
+    if conn is not None and conn.handle and conn.transaction_open:
+                            ^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 96, in handle
+    self._handle.resolve(self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 120, in resolve
+    return self.opener(connection)
+           ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 68, in open
+    connection.handle = cls._ENV.handle()
+                        ~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\local.py", line 79, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\__init__.py", line 164, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+_duckdb.IOException: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 404, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\main.py", line 609, in run
+    results = task.run()
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 775, in run
+    result = self.execute_with_hooks(selected_uids)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 701, in execute_with_hooks
+    before_run_status = self.before_run(adapter, selected_uids)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\run.py", line 1313, in before_run
+    self.create_schemas(adapter, required_schemas)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 883, in create_schemas
+    existing_schemas_lowered.update(ls_future.result())
+                                    ~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 453, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 402, in __get_result
+    raise self._exception
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\utils\executor.py", line 20, in connected
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 858, in list_schemas
+    for s in adapter.list_schemas(database_quoted)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\impl.py", line 221, in list_schemas
+    results = self.execute_macro(LIST_SCHEMAS_MACRO_NAME, kwargs={"database": database})
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\impl.py", line 1371, in execute_macro
+    with self.connections.exception_handler(f"macro {macro_name}"):
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 117, in exception_handler
+    self.rollback_if_open()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\connections.py", line 125, in rollback_if_open
+    if conn is not None and conn.handle and conn.transaction_open:
+                            ^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 96, in handle
+    self._handle.resolve(self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 120, in resolve
+    return self.opener(connection)
+           ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 68, in open
+    connection.handle = cls._ENV.handle()
+                        ~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\local.py", line 79, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\__init__.py", line 164, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+_duckdb.IOException: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+[0m13:21:24.639078 [debug] [MainThread]: Command `dbt run` failed at 13:21:24.638922 after 1.04 seconds
+[0m13:21:24.639385 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FECE719A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FECC83D910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FECE116450>]}
+[0m13:21:24.639669 [debug] [MainThread]: Flushing usage events
+[0m13:21:25.398496 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:24:21.653792 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D4E823C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D1801950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D7403C50>]}
+
+
+============================== 13:24:21.657578 | b22b6c11-ae5a-438d-b2cf-198f5101d2df ==============================
+[0m13:24:21.657578 [info ] [MainThread]: Running with dbt=1.12.7
+[0m13:24:21.658139 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'True', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run --debug', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14\\logs'}
+[0m13:24:21.892586 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b22b6c11-ae5a-438d-b2cf-198f5101d2df', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D519B820>]}
+[0m13:24:21.941128 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b22b6c11-ae5a-438d-b2cf-198f5101d2df', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D739A9C0>]}
+[0m13:24:21.943636 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m13:24:22.148772 [debug] [MainThread]: checksum: fb141e8de347aaa9c37d18bdf2b2dd61931c3d935e5d8666cca006973b227fef, vars: {}, profile: ecox14, target: dev, version: 1.12.7
+[0m13:24:22.260339 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m13:24:22.260842 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m13:24:22.261218 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m13:24:22.268100 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b22b6c11-ae5a-438d-b2cf-198f5101d2df', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D7AEB450>]}
+[0m13:24:22.379599 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\manifest.json
+[0m13:24:22.382247 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\semantic_manifest.json
+[0m13:24:22.400103 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\osi_document.json
+[0m13:24:22.409846 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b22b6c11-ae5a-438d-b2cf-198f5101d2df', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D7B61400>]}
+[0m13:24:22.410460 [info ] [MainThread]: Found 4 models, 8 data tests, 2 sources, 512 macros
+[0m13:24:22.410796 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b22b6c11-ae5a-438d-b2cf-198f5101d2df', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D7D66430>]}
+[0m13:24:22.412533 [info ] [MainThread]: 
+[0m13:24:22.413006 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m13:24:22.413296 [info ] [MainThread]: 
+[0m13:24:22.413725 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:24:22.417728 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_projeto'
+[0m13:24:22.489536 [debug] [ThreadPool]: Using duckdb connection "list_projeto"
+[0m13:24:22.490107 [debug] [ThreadPool]: On list_projeto: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "list_projeto"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"projeto"'
+    
+  
+  
+[0m13:24:22.490541 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:24:22.508737 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m13:24:22.509339 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "list_projeto"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"projeto"'
+    
+  
+  
+[0m13:24:22.509688 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:24:22.510031 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:24:22.535445 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m13:24:22.536047 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: macro list_schemas
+[0m13:24:22.536421 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:24:22.536737 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:24:22.555434 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:24:22.556024 [debug] [MainThread]: Connection 'list_projeto' was properly closed.
+[0m13:24:22.556433 [info ] [MainThread]: 
+[0m13:24:22.556866 [info ] [MainThread]: Finished running  in 0 hours 0 minutes and 0.14 seconds (0.14s).
+[0m13:24:22.557359 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+[0m13:24:22.566256 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 110, in exception_handler
+    yield
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 147, in add_query
+    cursor = connection.handle.cursor()
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 96, in handle
+    self._handle.resolve(self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 120, in resolve
+    return self.opener(connection)
+           ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 68, in open
+    connection.handle = cls._ENV.handle()
+                        ~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\local.py", line 79, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\__init__.py", line 164, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+_duckdb.IOException: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 110, in exception_handler
+    yield
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\impl.py", line 1372, in execute_macro
+    result = macro_function(**kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 427, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 20, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\clients\jinja.py", line 151, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 50, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\clients\jinja.py", line 151, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 33, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\clients\jinja.py", line 151, in __call__
+    return self.call_macro(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\clients\jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+  File "<template>", line 52, in macro
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\jinja2\runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\record.py", line 538, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\impl.py", line 523, in execute
+    return self.connections.execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 145, in execute
+    return super().execute(sql, auto_begin, fetch, limit)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 219, in execute
+    _, cursor = self.add_query(sql, auto_begin)
+                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 131, in add_query
+    with self.exception_handler(sql):
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 117, in exception_handler
+    self.rollback_if_open()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\connections.py", line 125, in rollback_if_open
+    if conn is not None and conn.handle and conn.transaction_open:
+                            ^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 96, in handle
+    self._handle.resolve(self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 120, in resolve
+    return self.opener(connection)
+           ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 68, in open
+    connection.handle = cls._ENV.handle()
+                        ~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\local.py", line 79, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\__init__.py", line 164, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+_duckdb.IOException: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\requires.py", line 404, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\cli\main.py", line 609, in run
+    results = task.run()
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 775, in run
+    result = self.execute_with_hooks(selected_uids)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 701, in execute_with_hooks
+    before_run_status = self.before_run(adapter, selected_uids)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\run.py", line 1313, in before_run
+    self.create_schemas(adapter, required_schemas)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 883, in create_schemas
+    existing_schemas_lowered.update(ls_future.result())
+                                    ~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 453, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 402, in __get_result
+    raise self._exception
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt_common\utils\executor.py", line 20, in connected
+    return func(*args, **kwargs)
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\task\runnable.py", line 858, in list_schemas
+    for s in adapter.list_schemas(database_quoted)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\sql\impl.py", line 221, in list_schemas
+    results = self.execute_macro(LIST_SCHEMAS_MACRO_NAME, kwargs={"database": database})
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\impl.py", line 1371, in execute_macro
+    with self.connections.exception_handler(f"macro {macro_name}"):
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 117, in exception_handler
+    self.rollback_if_open()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\base\connections.py", line 125, in rollback_if_open
+    if conn is not None and conn.handle and conn.transaction_open:
+                            ^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 96, in handle
+    self._handle.resolve(self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\contracts\connection.py", line 120, in resolve
+    return self.opener(connection)
+           ~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\connections.py", line 68, in open
+    connection.handle = cls._ENV.handle()
+                        ~~~~~~~~~~~~~~~^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\local.py", line 79, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Unifei\Matérias\ECOX14\meu-projeto\.venv\Lib\site-packages\dbt\adapters\duckdb\environments\__init__.py", line 164, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+_duckdb.IOException: IO Error: Cannot open file "C:\Unifei\Matérias\ECOX14\meu-projeto\meu-projeto\dados\ouro\projeto.duckdb": O sistema não pode encontrar o caminho especificado.
+
+
+[0m13:24:22.567745 [debug] [MainThread]: Command `dbt run` failed at 13:24:22.567624 after 1.03 seconds
+[0m13:24:22.568161 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D9119A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D723D910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000254D7B16390>]}
+[0m13:24:22.568547 [debug] [MainThread]: Flushing usage events
+[0m13:24:23.374787 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:27:10.272085 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB413323C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB3DC31950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB43803C50>]}
+
+
+============================== 13:27:10.275676 | f10c4f48-c38f-41d9-94ae-ff778f522f5a ==============================
+[0m13:27:10.275676 [info ] [MainThread]: Running with dbt=1.12.7
+[0m13:27:10.276237 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14\\logs'}
+[0m13:27:10.526952 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB4164B820>]}
+[0m13:27:10.574510 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB4379A9C0>]}
+[0m13:27:10.576794 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m13:27:10.763767 [debug] [MainThread]: checksum: fb141e8de347aaa9c37d18bdf2b2dd61931c3d935e5d8666cca006973b227fef, vars: {}, profile: ecox14, target: dev, version: 1.12.7
+[0m13:27:10.846201 [info ] [MainThread]: Unable to do partial parsing because profile has changed
+[0m13:27:10.846827 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB43EEAD50>]}
+[0m13:27:11.774877 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `relationships` defined on
+'fato_pratica_musical' in package 'ecox14' (models\schema.yml). Arguments to
+generic tests should be nested under the `arguments` property.
+[0m13:27:11.775479 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB43F69310>]}
+[0m13:27:11.938955 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB452EA5F0>]}
+[0m13:27:12.014103 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\manifest.json
+[0m13:27:12.016326 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\semantic_manifest.json
+[0m13:27:12.033140 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\osi_document.json
+[0m13:27:12.043366 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB45613930>]}
+[0m13:27:12.043822 [info ] [MainThread]: Found 4 models, 8 data tests, 2 sources, 512 macros
+[0m13:27:12.044371 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB455634D0>]}
+[0m13:27:12.045880 [info ] [MainThread]: 
+[0m13:27:12.046334 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m13:27:12.046718 [info ] [MainThread]: 
+[0m13:27:12.047150 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:27:12.050945 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_projeto'
+[0m13:27:12.105709 [debug] [ThreadPool]: Using duckdb connection "list_projeto"
+[0m13:27:12.106047 [debug] [ThreadPool]: On list_projeto: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "list_projeto"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"projeto"'
+    
+  
+  
+[0m13:27:12.106288 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:27:12.154967 [debug] [ThreadPool]: SQL status: OK in 0.049 seconds
+[0m13:27:12.156043 [debug] [ThreadPool]: On list_projeto: Close
+[0m13:27:12.156718 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_projeto, now create_projeto_ouro)
+[0m13:27:12.157354 [debug] [ThreadPool]: Creating schema "database: "projeto"
+schema: "ouro"
+"
+[0m13:27:12.162047 [debug] [ThreadPool]: Using duckdb connection "create_projeto_ouro"
+[0m13:27:12.162355 [debug] [ThreadPool]: On create_projeto_ouro: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "create_projeto_ouro"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='projeto'
+        and type != 'duckdb'
+    
+  
+[0m13:27:12.162548 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:27:12.164498 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m13:27:12.165483 [debug] [ThreadPool]: Using duckdb connection "create_projeto_ouro"
+[0m13:27:12.165715 [debug] [ThreadPool]: On create_projeto_ouro: BEGIN
+[0m13:27:12.166816 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:27:12.167052 [debug] [ThreadPool]: Using duckdb connection "create_projeto_ouro"
+[0m13:27:12.167219 [debug] [ThreadPool]: On create_projeto_ouro: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "create_projeto_ouro"} */
+
+    
+    
+        create schema if not exists "projeto"."ouro"
+    
+[0m13:27:12.167734 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:27:12.168311 [debug] [ThreadPool]: On create_projeto_ouro: COMMIT
+[0m13:27:12.168529 [debug] [ThreadPool]: Using duckdb connection "create_projeto_ouro"
+[0m13:27:12.168693 [debug] [ThreadPool]: On create_projeto_ouro: COMMIT
+[0m13:27:12.169098 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:27:12.169320 [debug] [ThreadPool]: On create_projeto_ouro: Close
+[0m13:27:12.170604 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_projeto_ouro'
+[0m13:27:12.174027 [debug] [ThreadPool]: Using duckdb connection "list_projeto_ouro"
+[0m13:27:12.174401 [debug] [ThreadPool]: On list_projeto_ouro: BEGIN
+[0m13:27:12.174641 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:27:12.175126 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:27:12.175341 [debug] [ThreadPool]: Using duckdb connection "list_projeto_ouro"
+[0m13:27:12.175530 [debug] [ThreadPool]: On list_projeto_ouro: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "list_projeto_ouro"} */
+select
+      'projeto' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'ouro'
+    and lower(table_catalog) = 'projeto'
+  
+[0m13:27:12.185799 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m13:27:12.186790 [debug] [ThreadPool]: On list_projeto_ouro: ROLLBACK
+[0m13:27:12.187336 [debug] [ThreadPool]: On list_projeto_ouro: Close
+[0m13:27:12.187993 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB4565B1D0>]}
+[0m13:27:12.188325 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:27:12.188515 [debug] [MainThread]: On master: BEGIN
+[0m13:27:12.188668 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:27:12.189209 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m13:27:12.189405 [debug] [MainThread]: On master: COMMIT
+[0m13:27:12.189573 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:27:12.189719 [debug] [MainThread]: On master: COMMIT
+[0m13:27:12.190119 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:27:12.190331 [debug] [MainThread]: On master: Close
+[0m13:27:12.220318 [debug] [Thread-1 (]: Began running node model.ecox14.dim_faixa_etaria
+[0m13:27:12.220785 [info ] [Thread-1 (]: 1 of 4 START sql table model ouro.dim_faixa_etaria ............................. [RUN]
+[0m13:27:12.221404 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.ecox14.dim_faixa_etaria'
+[0m13:27:12.221639 [debug] [Thread-1 (]: Began compiling node model.ecox14.dim_faixa_etaria
+[0m13:27:12.225083 [debug] [Thread-1 (]: Writing injected SQL for node "model.ecox14.dim_faixa_etaria"
+[0m13:27:12.226757 [debug] [Thread-1 (]: Began executing node model.ecox14.dim_faixa_etaria
+[0m13:27:12.227603 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.dim_faixa_etaria"
+[0m13:27:12.227881 [debug] [Thread-1 (]: On model.ecox14.dim_faixa_etaria: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.dim_faixa_etaria"} */
+select database_name, type from duckdb_databases()
+[0m13:27:12.228088 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m13:27:12.229085 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:12.229981 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.dim_faixa_etaria"
+[0m13:27:12.230220 [debug] [Thread-1 (]: On model.ecox14.dim_faixa_etaria: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.dim_faixa_etaria"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('projeto')
+                      and lower(schema_name) = lower('ouro')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m13:27:12.238008 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m13:27:12.277933 [debug] [Thread-1 (]: Writing runtime sql for node "model.ecox14.dim_faixa_etaria"
+[0m13:27:12.280099 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.dim_faixa_etaria"
+[0m13:27:12.280516 [debug] [Thread-1 (]: On model.ecox14.dim_faixa_etaria: BEGIN
+[0m13:27:12.281153 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:27:12.281412 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.dim_faixa_etaria"
+[0m13:27:12.281618 [debug] [Thread-1 (]: On model.ecox14.dim_faixa_etaria: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.dim_faixa_etaria"} */
+
+    
+
+    create  table
+      "projeto"."ouro"."dim_faixa_etaria__dbt_tmp"
+  
+    
+    as (
+      select '10-17' as faixa_etaria
+union all select '18-25'
+union all select '26-40'
+union all select '41+'
+    );
+    
+  
+[0m13:27:12.285493 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m13:27:12.289207 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.dim_faixa_etaria"
+[0m13:27:12.289489 [debug] [Thread-1 (]: On model.ecox14.dim_faixa_etaria: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.dim_faixa_etaria"} */
+alter table "projeto"."ouro"."dim_faixa_etaria__dbt_tmp" rename to "dim_faixa_etaria"
+[0m13:27:12.292977 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m13:27:12.304369 [debug] [Thread-1 (]: On model.ecox14.dim_faixa_etaria: COMMIT
+[0m13:27:12.304712 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.dim_faixa_etaria"
+[0m13:27:12.304959 [debug] [Thread-1 (]: On model.ecox14.dim_faixa_etaria: COMMIT
+[0m13:27:12.311659 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m13:27:12.315030 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.dim_faixa_etaria"
+[0m13:27:12.315431 [debug] [Thread-1 (]: On model.ecox14.dim_faixa_etaria: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.dim_faixa_etaria"} */
+
+      drop table if exists "projeto"."ouro"."dim_faixa_etaria__dbt_backup" cascade
+    
+[0m13:27:12.316396 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:12.318069 [debug] [Thread-1 (]: On model.ecox14.dim_faixa_etaria: Close
+[0m13:27:12.327226 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB41609BD0>]}
+[0m13:27:12.327787 [info ] [Thread-1 (]: 1 of 4 OK created sql table model ouro.dim_faixa_etaria ........................ [[32mOK[0m in 0.10s]
+[0m13:27:12.328310 [debug] [Thread-1 (]: Finished running node model.ecox14.dim_faixa_etaria
+[0m13:27:12.328610 [debug] [Thread-1 (]: Began running node model.ecox14.fato_habito_musical
+[0m13:27:12.328935 [info ] [Thread-1 (]: 2 of 4 START sql table model ouro.fato_habito_musical .......................... [RUN]
+[0m13:27:12.329491 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.ecox14.dim_faixa_etaria, now model.ecox14.fato_habito_musical)
+[0m13:27:12.329731 [debug] [Thread-1 (]: Began compiling node model.ecox14.fato_habito_musical
+[0m13:27:12.331100 [debug] [Thread-1 (]: Writing injected SQL for node "model.ecox14.fato_habito_musical"
+[0m13:27:12.332772 [debug] [Thread-1 (]: Began executing node model.ecox14.fato_habito_musical
+[0m13:27:12.337820 [debug] [Thread-1 (]: Writing runtime sql for node "model.ecox14.fato_habito_musical"
+[0m13:27:12.338770 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.fato_habito_musical"
+[0m13:27:12.339048 [debug] [Thread-1 (]: On model.ecox14.fato_habito_musical: BEGIN
+[0m13:27:12.339259 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:27:12.339844 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:12.340096 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.fato_habito_musical"
+[0m13:27:12.340317 [debug] [Thread-1 (]: On model.ecox14.fato_habito_musical: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.fato_habito_musical"} */
+
+    
+
+    create  table
+      "projeto"."ouro"."fato_habito_musical__dbt_tmp"
+  
+    
+    as (
+      select
+    faixa_etaria_comparacao as faixa_etaria,
+    count(*) as total_registros,
+    avg("Hours per day") as media_horas_musica,
+    avg(Anxiety) as media_ansiedade,
+    avg(Depression) as media_depressao,
+    avg(Insomnia) as media_insonia,
+    avg(OCD) as media_toc,
+    avg(indice_sofrimento_mental) as media_indice_sofrimento
+from "projeto"."prata"."mxmh"
+where faixa_etaria_comparacao is not null
+group by faixa_etaria_comparacao
+    );
+    
+  
+[0m13:27:12.359692 [debug] [Thread-1 (]: SQL status: OK in 0.019 seconds
+[0m13:27:12.361413 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.fato_habito_musical"
+[0m13:27:12.361685 [debug] [Thread-1 (]: On model.ecox14.fato_habito_musical: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.fato_habito_musical"} */
+alter table "projeto"."ouro"."fato_habito_musical__dbt_tmp" rename to "fato_habito_musical"
+[0m13:27:12.362565 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:12.363836 [debug] [Thread-1 (]: On model.ecox14.fato_habito_musical: COMMIT
+[0m13:27:12.364113 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.fato_habito_musical"
+[0m13:27:12.364320 [debug] [Thread-1 (]: On model.ecox14.fato_habito_musical: COMMIT
+[0m13:27:12.367289 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m13:27:12.368536 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.fato_habito_musical"
+[0m13:27:12.368787 [debug] [Thread-1 (]: On model.ecox14.fato_habito_musical: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.fato_habito_musical"} */
+
+      drop table if exists "projeto"."ouro"."fato_habito_musical__dbt_backup" cascade
+    
+[0m13:27:12.369424 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:27:12.370441 [debug] [Thread-1 (]: On model.ecox14.fato_habito_musical: Close
+[0m13:27:12.370856 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB459788D0>]}
+[0m13:27:12.371317 [info ] [Thread-1 (]: 2 of 4 OK created sql table model ouro.fato_habito_musical ..................... [[32mOK[0m in 0.04s]
+[0m13:27:12.371761 [debug] [Thread-1 (]: Finished running node model.ecox14.fato_habito_musical
+[0m13:27:12.372008 [debug] [Thread-1 (]: Began running node model.ecox14.fato_pratica_musical
+[0m13:27:12.372368 [info ] [Thread-1 (]: 3 of 4 START sql table model ouro.fato_pratica_musical ......................... [RUN]
+[0m13:27:12.372728 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.ecox14.fato_habito_musical, now model.ecox14.fato_pratica_musical)
+[0m13:27:12.372962 [debug] [Thread-1 (]: Began compiling node model.ecox14.fato_pratica_musical
+[0m13:27:12.374336 [debug] [Thread-1 (]: Writing injected SQL for node "model.ecox14.fato_pratica_musical"
+[0m13:27:12.375394 [debug] [Thread-1 (]: Began executing node model.ecox14.fato_pratica_musical
+[0m13:27:12.377416 [debug] [Thread-1 (]: Writing runtime sql for node "model.ecox14.fato_pratica_musical"
+[0m13:27:12.378579 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.fato_pratica_musical"
+[0m13:27:12.378885 [debug] [Thread-1 (]: On model.ecox14.fato_pratica_musical: BEGIN
+[0m13:27:12.379113 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:27:12.380274 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:12.380599 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.fato_pratica_musical"
+[0m13:27:12.380847 [debug] [Thread-1 (]: On model.ecox14.fato_pratica_musical: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.fato_pratica_musical"} */
+
+    
+
+    create  table
+      "projeto"."ouro"."fato_pratica_musical__dbt_tmp"
+  
+    
+    as (
+      select
+    faixa_etaria_comparacao as faixa_etaria,
+    count(*) as total_registros,
+    avg(Heart_Rate) as media_batimentos,
+    avg(Blood_Pressure) as media_pressao,
+    avg(Stress_Level) as media_estresse,
+    avg(Focus_Time) as media_foco,
+    avg(Performance_Score) as media_desempenho
+from "projeto"."prata"."musica"
+where faixa_etaria_comparacao is not null
+group by faixa_etaria_comparacao
+    );
+    
+  
+[0m13:27:12.388848 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m13:27:12.390475 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.fato_pratica_musical"
+[0m13:27:12.390745 [debug] [Thread-1 (]: On model.ecox14.fato_pratica_musical: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.fato_pratica_musical"} */
+alter table "projeto"."ouro"."fato_pratica_musical__dbt_tmp" rename to "fato_pratica_musical"
+[0m13:27:12.391367 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:27:12.392477 [debug] [Thread-1 (]: On model.ecox14.fato_pratica_musical: COMMIT
+[0m13:27:12.392720 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.fato_pratica_musical"
+[0m13:27:12.392911 [debug] [Thread-1 (]: On model.ecox14.fato_pratica_musical: COMMIT
+[0m13:27:12.395706 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m13:27:12.396969 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.fato_pratica_musical"
+[0m13:27:12.397231 [debug] [Thread-1 (]: On model.ecox14.fato_pratica_musical: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.fato_pratica_musical"} */
+
+      drop table if exists "projeto"."ouro"."fato_pratica_musical__dbt_backup" cascade
+    
+[0m13:27:12.397870 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:27:12.398809 [debug] [Thread-1 (]: On model.ecox14.fato_pratica_musical: Close
+[0m13:27:12.399231 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB45577690>]}
+[0m13:27:12.399685 [info ] [Thread-1 (]: 3 of 4 OK created sql table model ouro.fato_pratica_musical .................... [[32mOK[0m in 0.03s]
+[0m13:27:12.400190 [debug] [Thread-1 (]: Finished running node model.ecox14.fato_pratica_musical
+[0m13:27:12.400645 [debug] [Thread-1 (]: Began running node model.ecox14.vw_influencia_musica
+[0m13:27:12.400964 [info ] [Thread-1 (]: 4 of 4 START sql view model ouro.vw_influencia_musica .......................... [RUN]
+[0m13:27:12.401379 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.ecox14.fato_pratica_musical, now model.ecox14.vw_influencia_musica)
+[0m13:27:12.401619 [debug] [Thread-1 (]: Began compiling node model.ecox14.vw_influencia_musica
+[0m13:27:12.403305 [debug] [Thread-1 (]: Writing injected SQL for node "model.ecox14.vw_influencia_musica"
+[0m13:27:12.404318 [debug] [Thread-1 (]: Began executing node model.ecox14.vw_influencia_musica
+[0m13:27:12.415780 [debug] [Thread-1 (]: Writing runtime sql for node "model.ecox14.vw_influencia_musica"
+[0m13:27:12.416955 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.vw_influencia_musica"
+[0m13:27:12.417284 [debug] [Thread-1 (]: On model.ecox14.vw_influencia_musica: BEGIN
+[0m13:27:12.417499 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:27:12.418147 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:12.418418 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.vw_influencia_musica"
+[0m13:27:12.418647 [debug] [Thread-1 (]: On model.ecox14.vw_influencia_musica: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.vw_influencia_musica"} */
+
+  
+  create view "projeto"."ouro"."vw_influencia_musica__dbt_tmp" as (
+    
+
+select
+    d.faixa_etaria,
+    p.total_registros as registros_pratica,
+    p.media_batimentos,
+    p.media_pressao,
+    p.media_estresse,
+    p.media_foco,
+    p.media_desempenho,
+    h.total_registros as registros_habitos,
+    h.media_horas_musica,
+    h.media_ansiedade,
+    h.media_depressao,
+    h.media_insonia,
+    h.media_toc,
+    h.media_indice_sofrimento
+from "projeto"."ouro"."dim_faixa_etaria" d
+left join "projeto"."ouro"."fato_pratica_musical" p using (faixa_etaria)
+left join "projeto"."ouro"."fato_habito_musical" h using (faixa_etaria)
+  );
+
+[0m13:27:12.422887 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m13:27:12.424639 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.vw_influencia_musica"
+[0m13:27:12.425504 [debug] [Thread-1 (]: On model.ecox14.vw_influencia_musica: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.vw_influencia_musica"} */
+alter view "projeto"."ouro"."vw_influencia_musica__dbt_tmp" rename to "vw_influencia_musica"
+[0m13:27:12.426223 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:27:12.427299 [debug] [Thread-1 (]: On model.ecox14.vw_influencia_musica: COMMIT
+[0m13:27:12.427564 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.vw_influencia_musica"
+[0m13:27:12.427764 [debug] [Thread-1 (]: On model.ecox14.vw_influencia_musica: COMMIT
+[0m13:27:12.430669 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m13:27:12.431891 [debug] [Thread-1 (]: Using duckdb connection "model.ecox14.vw_influencia_musica"
+[0m13:27:12.432151 [debug] [Thread-1 (]: On model.ecox14.vw_influencia_musica: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "model.ecox14.vw_influencia_musica"} */
+
+      drop view if exists "projeto"."ouro"."vw_influencia_musica__dbt_backup" cascade
+    
+[0m13:27:12.432772 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:27:12.433706 [debug] [Thread-1 (]: On model.ecox14.vw_influencia_musica: Close
+[0m13:27:12.434114 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f10c4f48-c38f-41d9-94ae-ff778f522f5a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB45968B90>]}
+[0m13:27:12.434519 [info ] [Thread-1 (]: 4 of 4 OK created sql view model ouro.vw_influencia_musica ..................... [[32mOK[0m in 0.03s]
+[0m13:27:12.434969 [debug] [Thread-1 (]: Finished running node model.ecox14.vw_influencia_musica
+[0m13:27:12.435886 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:27:12.436101 [debug] [MainThread]: On master: BEGIN
+[0m13:27:12.436271 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m13:27:12.436755 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:27:12.436972 [debug] [MainThread]: On master: COMMIT
+[0m13:27:12.437148 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:27:12.437301 [debug] [MainThread]: On master: COMMIT
+[0m13:27:12.437703 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:27:12.437913 [debug] [MainThread]: On master: Close
+[0m13:27:12.438174 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:27:12.438324 [debug] [MainThread]: Connection 'create_projeto_ouro' was properly closed.
+[0m13:27:12.438458 [debug] [MainThread]: Connection 'list_projeto_ouro' was properly closed.
+[0m13:27:12.438604 [debug] [MainThread]: Connection 'model.ecox14.vw_influencia_musica' was properly closed.
+[0m13:27:12.438855 [info ] [MainThread]: 
+[0m13:27:12.439215 [info ] [MainThread]: Finished running 3 table models, 1 view model in 0 hours 0 minutes and 0.39 seconds (0.39s).
+[0m13:27:12.439966 [debug] [MainThread]: Command end result
+[0m13:27:12.461742 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\manifest.json
+[0m13:27:12.463925 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\semantic_manifest.json
+[0m13:27:12.465970 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\osi_document.json
+[0m13:27:12.470850 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\run_results.json
+[0m13:27:12.471140 [info ] [MainThread]: 
+[0m13:27:12.471573 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m13:27:12.471985 [info ] [MainThread]: 
+[0m13:27:12.472314 [info ] [MainThread]: Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=4
+[0m13:27:12.472782 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m13:27:12.473729 [debug] [MainThread]: Command `dbt run` succeeded at 13:27:12.473635 after 2.35 seconds
+[0m13:27:12.474031 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB41D1DD90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB455336B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AB43FD3230>]}
+[0m13:27:12.474320 [debug] [MainThread]: Flushing usage events
+[0m13:27:13.369279 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:27:15.231959 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F152323C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F11B41950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F17703C50>]}
+
+
+============================== 13:27:15.235295 | feb34fe4-d42d-42b7-baa4-a811f3f49b4a ==============================
+[0m13:27:15.235295 [info ] [MainThread]: Running with dbt=1.12.7
+[0m13:27:15.235829 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt test', 'log_path': 'C:\\Unifei\\Matérias\\ECOX14\\meu-projeto\\ecox14\\logs'}
+[0m13:27:15.496472 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'feb34fe4-d42d-42b7-baa4-a811f3f49b4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F1554B820>]}
+[0m13:27:15.543998 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'feb34fe4-d42d-42b7-baa4-a811f3f49b4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F1769A9C0>]}
+[0m13:27:15.546234 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m13:27:15.735624 [debug] [MainThread]: checksum: fb141e8de347aaa9c37d18bdf2b2dd61931c3d935e5d8666cca006973b227fef, vars: {}, profile: ecox14, target: dev, version: 1.12.7
+[0m13:27:15.862628 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m13:27:15.862959 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m13:27:15.863154 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m13:27:15.870552 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'feb34fe4-d42d-42b7-baa4-a811f3f49b4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F17DEF450>]}
+[0m13:27:15.976759 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\manifest.json
+[0m13:27:15.979094 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\semantic_manifest.json
+[0m13:27:15.995683 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\osi_document.json
+[0m13:27:16.022838 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'feb34fe4-d42d-42b7-baa4-a811f3f49b4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F190F0C80>]}
+[0m13:27:16.023335 [info ] [MainThread]: Found 4 models, 8 data tests, 2 sources, 512 macros
+[0m13:27:16.023742 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'feb34fe4-d42d-42b7-baa4-a811f3f49b4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F190A20B0>]}
+[0m13:27:16.025307 [info ] [MainThread]: 
+[0m13:27:16.025678 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m13:27:16.025931 [info ] [MainThread]: 
+[0m13:27:16.026355 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:27:16.030037 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_projeto_ouro'
+[0m13:27:16.083836 [debug] [ThreadPool]: Using duckdb connection "list_projeto_ouro"
+[0m13:27:16.084166 [debug] [ThreadPool]: On list_projeto_ouro: BEGIN
+[0m13:27:16.084354 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:27:16.118677 [debug] [ThreadPool]: SQL status: OK in 0.034 seconds
+[0m13:27:16.119003 [debug] [ThreadPool]: Using duckdb connection "list_projeto_ouro"
+[0m13:27:16.119208 [debug] [ThreadPool]: On list_projeto_ouro: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "connection_name": "list_projeto_ouro"} */
+select
+      'projeto' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'ouro'
+    and lower(table_catalog) = 'projeto'
+  
+[0m13:27:16.126308 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m13:27:16.128012 [debug] [ThreadPool]: On list_projeto_ouro: ROLLBACK
+[0m13:27:16.128463 [debug] [ThreadPool]: On list_projeto_ouro: Close
+[0m13:27:16.129592 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'feb34fe4-d42d-42b7-baa4-a811f3f49b4a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F194B8390>]}
+[0m13:27:16.129895 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:27:16.130071 [debug] [MainThread]: On master: BEGIN
+[0m13:27:16.130224 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:27:16.130628 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:27:16.130844 [debug] [MainThread]: On master: COMMIT
+[0m13:27:16.131017 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:27:16.131167 [debug] [MainThread]: On master: COMMIT
+[0m13:27:16.131458 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:27:16.131663 [debug] [MainThread]: On master: Close
+[0m13:27:16.134523 [debug] [Thread-1 (]: Began running node test.ecox14.grao_fato_habito_musical
+[0m13:27:16.134805 [info ] [Thread-1 (]: 1 of 8 START test grao_fato_habito_musical ..................................... [RUN]
+[0m13:27:16.135279 [debug] [Thread-1 (]: Acquiring new duckdb connection 'test.ecox14.grao_fato_habito_musical'
+[0m13:27:16.135523 [debug] [Thread-1 (]: Began compiling node test.ecox14.grao_fato_habito_musical
+[0m13:27:16.139471 [debug] [Thread-1 (]: Writing injected SQL for node "test.ecox14.grao_fato_habito_musical"
+[0m13:27:16.140562 [debug] [Thread-1 (]: Began executing node test.ecox14.grao_fato_habito_musical
+[0m13:27:16.141245 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.grao_fato_habito_musical"
+[0m13:27:16.141541 [debug] [Thread-1 (]: On test.ecox14.grao_fato_habito_musical: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "test.ecox14.grao_fato_habito_musical"} */
+select database_name, type from duckdb_databases()
+[0m13:27:16.141754 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m13:27:16.142929 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:16.143894 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.grao_fato_habito_musical"
+[0m13:27:16.144161 [debug] [Thread-1 (]: On test.ecox14.grao_fato_habito_musical: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "test.ecox14.grao_fato_habito_musical"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('projeto')
+                      and lower(schema_name) = lower('ouro_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m13:27:16.150189 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m13:27:16.164064 [debug] [Thread-1 (]: Writing runtime sql for node "test.ecox14.grao_fato_habito_musical"
+[0m13:27:16.166212 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.grao_fato_habito_musical"
+[0m13:27:16.166545 [debug] [Thread-1 (]: On test.ecox14.grao_fato_habito_musical: BEGIN
+[0m13:27:16.167059 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:27:16.167306 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.grao_fato_habito_musical"
+[0m13:27:16.167515 [debug] [Thread-1 (]: On test.ecox14.grao_fato_habito_musical: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "test.ecox14.grao_fato_habito_musical"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select faixa_etaria, count(*)
+from "projeto"."ouro"."fato_habito_musical"
+group by faixa_etaria
+having count(*) > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m13:27:16.172003 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m13:27:16.175453 [debug] [Thread-1 (]: On test.ecox14.grao_fato_habito_musical: ROLLBACK
+[0m13:27:16.175972 [debug] [Thread-1 (]: On test.ecox14.grao_fato_habito_musical: Close
+[0m13:27:16.176466 [info ] [Thread-1 (]: 1 of 8 PASS grao_fato_habito_musical ........................................... [[32mPASS[0m in 0.04s]
+[0m13:27:16.176962 [debug] [Thread-1 (]: Finished running node test.ecox14.grao_fato_habito_musical
+[0m13:27:16.177459 [debug] [Thread-1 (]: Began running node test.ecox14.grao_fato_pratica_musical
+[0m13:27:16.177783 [info ] [Thread-1 (]: 2 of 8 START test grao_fato_pratica_musical .................................... [RUN]
+[0m13:27:16.178189 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ecox14.grao_fato_habito_musical, now test.ecox14.grao_fato_pratica_musical)
+[0m13:27:16.178414 [debug] [Thread-1 (]: Began compiling node test.ecox14.grao_fato_pratica_musical
+[0m13:27:16.179662 [debug] [Thread-1 (]: Writing injected SQL for node "test.ecox14.grao_fato_pratica_musical"
+[0m13:27:16.180603 [debug] [Thread-1 (]: Began executing node test.ecox14.grao_fato_pratica_musical
+[0m13:27:16.182323 [debug] [Thread-1 (]: Writing runtime sql for node "test.ecox14.grao_fato_pratica_musical"
+[0m13:27:16.183425 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.grao_fato_pratica_musical"
+[0m13:27:16.183684 [debug] [Thread-1 (]: On test.ecox14.grao_fato_pratica_musical: BEGIN
+[0m13:27:16.183900 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:27:16.184636 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:16.184888 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.grao_fato_pratica_musical"
+[0m13:27:16.185084 [debug] [Thread-1 (]: On test.ecox14.grao_fato_pratica_musical: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "test.ecox14.grao_fato_pratica_musical"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select faixa_etaria, count(*)
+from "projeto"."ouro"."fato_pratica_musical"
+group by faixa_etaria
+having count(*) > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m13:27:16.187037 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m13:27:16.188083 [debug] [Thread-1 (]: On test.ecox14.grao_fato_pratica_musical: ROLLBACK
+[0m13:27:16.188554 [debug] [Thread-1 (]: On test.ecox14.grao_fato_pratica_musical: Close
+[0m13:27:16.188961 [info ] [Thread-1 (]: 2 of 8 PASS grao_fato_pratica_musical .......................................... [[32mPASS[0m in 0.01s]
+[0m13:27:16.189460 [debug] [Thread-1 (]: Finished running node test.ecox14.grao_fato_pratica_musical
+[0m13:27:16.189759 [debug] [Thread-1 (]: Began running node test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025
+[0m13:27:16.190061 [info ] [Thread-1 (]: 3 of 8 START test not_null_dim_faixa_etaria_faixa_etaria ....................... [RUN]
+[0m13:27:16.190486 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ecox14.grao_fato_pratica_musical, now test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025)
+[0m13:27:16.190740 [debug] [Thread-1 (]: Began compiling node test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025
+[0m13:27:16.199432 [debug] [Thread-1 (]: Writing injected SQL for node "test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025"
+[0m13:27:16.200983 [debug] [Thread-1 (]: Began executing node test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025
+[0m13:27:16.202138 [debug] [Thread-1 (]: Writing runtime sql for node "test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025"
+[0m13:27:16.203178 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025"
+[0m13:27:16.203444 [debug] [Thread-1 (]: On test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025: BEGIN
+[0m13:27:16.203648 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:27:16.204256 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:16.204499 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025"
+[0m13:27:16.204783 [debug] [Thread-1 (]: On test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select faixa_etaria
+from "projeto"."ouro"."dim_faixa_etaria"
+where faixa_etaria is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m13:27:16.206490 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:16.207517 [debug] [Thread-1 (]: On test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025: ROLLBACK
+[0m13:27:16.207944 [debug] [Thread-1 (]: On test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025: Close
+[0m13:27:16.208409 [info ] [Thread-1 (]: 3 of 8 PASS not_null_dim_faixa_etaria_faixa_etaria ............................. [[32mPASS[0m in 0.02s]
+[0m13:27:16.208943 [debug] [Thread-1 (]: Finished running node test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025
+[0m13:27:16.209194 [debug] [Thread-1 (]: Began running node test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f
+[0m13:27:16.209502 [info ] [Thread-1 (]: 4 of 8 START test not_null_fato_habito_musical_faixa_etaria .................... [RUN]
+[0m13:27:16.209902 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ecox14.not_null_dim_faixa_etaria_faixa_etaria.562169a025, now test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f)
+[0m13:27:16.210151 [debug] [Thread-1 (]: Began compiling node test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f
+[0m13:27:16.214141 [debug] [Thread-1 (]: Writing injected SQL for node "test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f"
+[0m13:27:16.215693 [debug] [Thread-1 (]: Began executing node test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f
+[0m13:27:16.216867 [debug] [Thread-1 (]: Writing runtime sql for node "test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f"
+[0m13:27:16.217898 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f"
+[0m13:27:16.218155 [debug] [Thread-1 (]: On test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f: BEGIN
+[0m13:27:16.218364 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:27:16.218964 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:16.219207 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f"
+[0m13:27:16.219424 [debug] [Thread-1 (]: On test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select faixa_etaria
+from "projeto"."ouro"."fato_habito_musical"
+where faixa_etaria is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m13:27:16.220452 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:16.221489 [debug] [Thread-1 (]: On test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f: ROLLBACK
+[0m13:27:16.221940 [debug] [Thread-1 (]: On test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f: Close
+[0m13:27:16.222373 [info ] [Thread-1 (]: 4 of 8 PASS not_null_fato_habito_musical_faixa_etaria .......................... [[32mPASS[0m in 0.01s]
+[0m13:27:16.222909 [debug] [Thread-1 (]: Finished running node test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f
+[0m13:27:16.223183 [debug] [Thread-1 (]: Began running node test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd
+[0m13:27:16.223483 [info ] [Thread-1 (]: 5 of 8 START test not_null_fato_pratica_musical_faixa_etaria ................... [RUN]
+[0m13:27:16.223932 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ecox14.not_null_fato_habito_musical_faixa_etaria.c0424e171f, now test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd)
+[0m13:27:16.224191 [debug] [Thread-1 (]: Began compiling node test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd
+[0m13:27:16.229415 [debug] [Thread-1 (]: Writing injected SQL for node "test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd"
+[0m13:27:16.231171 [debug] [Thread-1 (]: Began executing node test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd
+[0m13:27:16.232436 [debug] [Thread-1 (]: Writing runtime sql for node "test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd"
+[0m13:27:16.233487 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd"
+[0m13:27:16.233754 [debug] [Thread-1 (]: On test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd: BEGIN
+[0m13:27:16.233964 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:27:16.234566 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:16.234820 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd"
+[0m13:27:16.235034 [debug] [Thread-1 (]: On test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select faixa_etaria
+from "projeto"."ouro"."fato_pratica_musical"
+where faixa_etaria is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m13:27:16.236461 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:16.237507 [debug] [Thread-1 (]: On test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd: ROLLBACK
+[0m13:27:16.237959 [debug] [Thread-1 (]: On test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd: Close
+[0m13:27:16.238381 [info ] [Thread-1 (]: 5 of 8 PASS not_null_fato_pratica_musical_faixa_etaria ......................... [[32mPASS[0m in 0.01s]
+[0m13:27:16.238888 [debug] [Thread-1 (]: Finished running node test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd
+[0m13:27:16.239162 [debug] [Thread-1 (]: Began running node test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2
+[0m13:27:16.239462 [info ] [Thread-1 (]: 6 of 8 START test relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_  [RUN]
+[0m13:27:16.239900 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ecox14.not_null_fato_pratica_musical_faixa_etaria.73a1bf42bd, now test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2)
+[0m13:27:16.240149 [debug] [Thread-1 (]: Began compiling node test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2
+[0m13:27:16.250536 [debug] [Thread-1 (]: Writing injected SQL for node "test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2"
+[0m13:27:16.252693 [debug] [Thread-1 (]: Began executing node test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2
+[0m13:27:16.253917 [debug] [Thread-1 (]: Writing runtime sql for node "test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2"
+[0m13:27:16.255009 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2"
+[0m13:27:16.255286 [debug] [Thread-1 (]: On test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2: BEGIN
+[0m13:27:16.255510 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:27:16.256056 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:16.256290 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2"
+[0m13:27:16.256507 [debug] [Thread-1 (]: On test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select faixa_etaria as from_field
+    from "projeto"."ouro"."fato_habito_musical"
+    where faixa_etaria is not null
+),
+
+parent as (
+    select faixa_etaria as to_field
+    from "projeto"."ouro"."dim_faixa_etaria"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m13:27:16.263837 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m13:27:16.265041 [debug] [Thread-1 (]: On test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2: ROLLBACK
+[0m13:27:16.265582 [debug] [Thread-1 (]: On test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2: Close
+[0m13:27:16.266043 [info ] [Thread-1 (]: 6 of 8 PASS relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_  [[32mPASS[0m in 0.03s]
+[0m13:27:16.266627 [debug] [Thread-1 (]: Finished running node test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2
+[0m13:27:16.267033 [debug] [Thread-1 (]: Began running node test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965
+[0m13:27:16.267415 [info ] [Thread-1 (]: 7 of 8 START test relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_  [RUN]
+[0m13:27:16.267826 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ecox14.relationships_fato_habito_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.973c1b1ec2, now test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965)
+[0m13:27:16.268070 [debug] [Thread-1 (]: Began compiling node test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965
+[0m13:27:16.275031 [debug] [Thread-1 (]: Writing injected SQL for node "test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965"
+[0m13:27:16.276198 [debug] [Thread-1 (]: Began executing node test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965
+[0m13:27:16.277593 [debug] [Thread-1 (]: Writing runtime sql for node "test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965"
+[0m13:27:16.279280 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965"
+[0m13:27:16.279585 [debug] [Thread-1 (]: On test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965: BEGIN
+[0m13:27:16.279793 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:27:16.280327 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:27:16.280576 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965"
+[0m13:27:16.280786 [debug] [Thread-1 (]: On test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select faixa_etaria as from_field
+    from "projeto"."ouro"."fato_pratica_musical"
+    where faixa_etaria is not null
+),
+
+parent as (
+    select faixa_etaria as to_field
+    from "projeto"."ouro"."dim_faixa_etaria"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m13:27:16.282853 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m13:27:16.283965 [debug] [Thread-1 (]: On test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965: ROLLBACK
+[0m13:27:16.284412 [debug] [Thread-1 (]: On test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965: Close
+[0m13:27:16.284926 [info ] [Thread-1 (]: 7 of 8 PASS relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_  [[32mPASS[0m in 0.02s]
+[0m13:27:16.285408 [debug] [Thread-1 (]: Finished running node test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965
+[0m13:27:16.285666 [debug] [Thread-1 (]: Began running node test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765
+[0m13:27:16.285947 [info ] [Thread-1 (]: 8 of 8 START test unique_dim_faixa_etaria_faixa_etaria ......................... [RUN]
+[0m13:27:16.286333 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ecox14.relationships_fato_pratica_musical_faixa_etaria__faixa_etaria__ref_dim_faixa_etaria_.24263df965, now test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765)
+[0m13:27:16.286567 [debug] [Thread-1 (]: Began compiling node test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765
+[0m13:27:16.292214 [debug] [Thread-1 (]: Writing injected SQL for node "test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765"
+[0m13:27:16.293771 [debug] [Thread-1 (]: Began executing node test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765
+[0m13:27:16.295054 [debug] [Thread-1 (]: Writing runtime sql for node "test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765"
+[0m13:27:16.296221 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765"
+[0m13:27:16.296581 [debug] [Thread-1 (]: On test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765: BEGIN
+[0m13:27:16.296822 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:27:16.297530 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:27:16.297794 [debug] [Thread-1 (]: Using duckdb connection "test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765"
+[0m13:27:16.298003 [debug] [Thread-1 (]: On test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "ecox14", "target_name": "dev", "node_id": "test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    faixa_etaria as unique_field,
+    count(*) as n_records
+
+from "projeto"."ouro"."dim_faixa_etaria"
+where faixa_etaria is not null
+group by faixa_etaria
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m13:27:16.299989 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m13:27:16.301191 [debug] [Thread-1 (]: On test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765: ROLLBACK
+[0m13:27:16.301644 [debug] [Thread-1 (]: On test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765: Close
+[0m13:27:16.302076 [info ] [Thread-1 (]: 8 of 8 PASS unique_dim_faixa_etaria_faixa_etaria ............................... [[32mPASS[0m in 0.02s]
+[0m13:27:16.302568 [debug] [Thread-1 (]: Finished running node test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765
+[0m13:27:16.303507 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:27:16.303741 [debug] [MainThread]: On master: BEGIN
+[0m13:27:16.303925 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m13:27:16.304403 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:27:16.304619 [debug] [MainThread]: On master: COMMIT
+[0m13:27:16.304794 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:27:16.304949 [debug] [MainThread]: On master: COMMIT
+[0m13:27:16.305311 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:27:16.305502 [debug] [MainThread]: On master: Close
+[0m13:27:16.305758 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:27:16.305910 [debug] [MainThread]: Connection 'list_projeto_ouro' was properly closed.
+[0m13:27:16.306043 [debug] [MainThread]: Connection 'test.ecox14.unique_dim_faixa_etaria_faixa_etaria.802bca8765' was properly closed.
+[0m13:27:16.306266 [info ] [MainThread]: 
+[0m13:27:16.306578 [info ] [MainThread]: Finished running 8 data tests in 0 hours 0 minutes and 0.28 seconds (0.28s).
+[0m13:27:16.307641 [debug] [MainThread]: Command end result
+[0m13:27:16.331110 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\manifest.json
+[0m13:27:16.333582 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\semantic_manifest.json
+[0m13:27:16.335798 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\osi_document.json
+[0m13:27:16.341703 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Unifei\Matérias\ECOX14\meu-projeto\ecox14\target\run_results.json
+[0m13:27:16.341985 [info ] [MainThread]: 
+[0m13:27:16.342490 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m13:27:16.342820 [info ] [MainThread]: 
+[0m13:27:16.343148 [info ] [MainThread]: Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=8
+[0m13:27:16.344002 [debug] [MainThread]: Command `dbt test` succeeded at 13:27:16.343906 after 1.23 seconds
+[0m13:27:16.344342 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F1753D910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F1903E2B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011F195201B0>]}
+[0m13:27:16.344572 [debug] [MainThread]: Flushing usage events
+[0m13:27:17.054282 [debug] [MainThread]: An error was encountered while trying to flush usage events

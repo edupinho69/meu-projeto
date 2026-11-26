@@ -2,9 +2,9 @@ from pathlib import Path
 import pandas as pd
 from data_profiling import ProfileReport
 
-BRONZE = Path("dados/bronze/musica")
+from config import BRONZE as DADOS_BRONZE, RELATORIOS
+BRONZE = DADOS_BRONZE / "musica"
 PADRAO = "music_*.csv"
-RELATORIOS = Path("relatorios")
 
 #Funcao responsavel por pegar a versao mais recente do CSV presente na camada BRONZE
 def mais_recente():

@@ -1,0 +1,28 @@
+version: 2
+models:
+  - name: dim_faixa_etaria
+    description: Faixas etárias padronizadas para comparação agregada entre as fontes.
+    columns:
+      - name: faixa_etaria
+        description: Faixa etária comum às duas fontes.
+        data_tests: [unique, not_null]
+  - name: fato_pratica_musical
+    description: Indicadores físicos e de desempenho durante a prática musical, agregados por faixa etária.
+    columns:
+      - name: faixa_etaria
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_faixa_etaria')
+              field: faixa_etaria
+  - name: fato_habito_musical
+    description: Hábitos de escuta e indicadores autorrelatados de saúde mental, agregados por faixa etária.
+    columns:
+      - name: faixa_etaria
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_faixa_etaria')
+              field: faixa_etaria
+  - name: vw_influencia_musica
+    description: Visão comparativa das métricas físicas e mentais por faixa etária. As fontes não compartilham indivíduos.

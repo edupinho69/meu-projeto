@@ -4,8 +4,8 @@ from pathlib import Path
 import pandas as pd
 import limpeza
 
-BRONZE = Path("dados/bronze/mxmh")
-PRATA = Path("dados/prata")
+from config import BRONZE as DADOS_BRONZE, PRATA
+BRONZE = DADOS_BRONZE / "mxmh"
 PADRAO = "mxmh_*.csv"
 
 COLUNAS_SIM_NAO = [

@@ -3,8 +3,9 @@ import shutil
 from datetime import date, datetime
 from pathlib import Path
 
-ORIGEM = Path("mxmh_original_recebido.csv")
-BRONZE = Path("dados/bronze/mxmh")
+from config import RAIZ, BRONZE as DADOS_BRONZE
+ORIGEM = RAIZ / "mxmh_original_recebido.csv"
+BRONZE = DADOS_BRONZE / "mxmh"
 
 #Funcao responsavel por copiar o arquivo CSV atual para a camada BRONZE com data do dia
 def copiar(origem):

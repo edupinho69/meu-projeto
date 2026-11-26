@@ -1,0 +1,8 @@
+ecox14:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "C:/Unifei/Matérias/ECOX14/meu-projeto/dados/ouro/projeto.duckdb"
+      schema: ouro
+      threads: 1

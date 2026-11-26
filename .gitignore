@@ -7,3 +7,11 @@ __pycache__/
 relatorios/
 music_original_recebido.csv
 mxmh_original_recebido.csv
+
+# Artefatos locais da camada Ouro e do pipeline
+dados/ouro/*.duckdb
+dados/ouro/*.wal
+pipeline.log
+duckdb.exe
+ecox14/target/
+ecox14/dbt_packages/

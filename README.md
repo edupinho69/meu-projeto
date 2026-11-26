@@ -217,3 +217,61 @@ python src/explorar.py todas       # gera os dois de uma vez
 python src/transformar_musica.py   # gera a prata da fonte musica
 python src/transformar_mxmh.py     # gera a prata da fonte mxmh
 ```
+
+## Continuação do pipeline 
+
+A estrutura original `dados/`, `src/` e `relatorios/` foi preservada. Foram acrescentados somente os arquivos e diretórios das etapas seguintes, usando os nomes apresentados nos slides.
+
+### Decisão de enriquecimento
+
+As fontes Música e MxMH não possuem identificador comum de pessoa. Por isso, não é válido fazer merge de respondentes. Em `src/enriquecer.py`, as duas fontes recebem uma chave comparável (`faixa_etaria_comparacao`) com os mesmos intervalos. A análise posterior agrega cada fonte separadamente e compara os resultados por essa dimensão. A ausência de uma faixa em uma das fontes é mantida, sem inventar observações.
+
+### Grão das tabelas Ouro
+
+- `dim_faixa_etaria`: uma linha por faixa etária (`10-17`, `18-25`, `26-40`, `41+`).
+- `fato_pratica_musical`: uma linha por faixa etária, com médias de indicadores físicos e de desempenho da fonte Música.
+- `fato_habito_musical`: uma linha por faixa etária, com médias de horas de escuta e indicadores autorrelatados da fonte MxMH.
+- `vw_influencia_musica`: uma linha por faixa etária, reunindo os agregados das duas fatos.
+
+As fatos não representam os mesmos indivíduos; a view é uma comparação agregada, não uma junção pessoa a pessoa nem evidência de causalidade.
+
+### Arquivos acrescentados seguindo os slides
+
+- `src/config.py`: caminhos globais e `configurar_log()`.
+- `src/pipeline.py`: etapas `ingestao`, `transformacao`, `enriquecimento`, `carga` e `modelagem`, com retomada por etapa e logging em `pipeline.log`.
+- `src/enriquecer.py`: harmonização e validação da chave de comparação.
+- `src/carga.py`: `conectar()`, `criar_esquemas()`, `carregar_prata()`, `construir_ouro()` (mantida para comparação didática) e `conferir()`.
+- `ecox14/dbt_project.yml`, `ecox14/models/sources.yml`, modelos SQL, `ecox14/models/schema.yml` e testes SQL em `ecox14/tests/`.
+- `dashboard/consultas.py` e `dashboard/painel.py`: consulta somente leitura e interface Streamlit, fora do pipeline.
+
+### Instalação e execução
+
+```bash
+python -m venv .venv
+source .venv/bin/activate          # no Windows: .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+python src/ingerir_musica.py       # traz a fonte musica pra bronze
+python src/ingerir_mxmh.py         # traz a fonte mxmh pra bronze
+
+python src/explorar.py musica      # gera o relatório da fonte musica
+python src/explorar.py mxmh        # gera o relatório da fonte mxmh
+python src/explorar.py todas       # gera os dois de uma vez
+
+python src/transformar_musica.py   # gera a prata da fonte musica
+python src/transformar_mxmh.py     # gera a prata da fonte mxmh
+
+python src/pipeline.py
+
+python src/pipeline.py enriquecimento
+python src/pipeline.py carga
+python src/pipeline.py modelagem
+
+cd ecox14
+dbt docs generate
+dbt docs serve
+
+streamlit run dashboard/painel.py
+```
+
+
